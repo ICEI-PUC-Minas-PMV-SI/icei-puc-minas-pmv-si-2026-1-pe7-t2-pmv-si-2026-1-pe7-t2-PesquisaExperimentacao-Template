@@ -54,5 +54,3 @@ Nosso pipeline de experimentação foi estruturado de forma modular e replicáve
    * Aplicação do SMOTE estritamente no conjunto de Treino.
 5. **Modelagem:** Instanciação e treinamento do algoritmo Random Forest Classifier.
 6. **Avaliação:** Extração de matriz de confusão e cálculo de métricas (Foco em Recall e AUC), gerando relatórios de classificação.
-
-Este fluxo garante a rastreabilidade do experimento e assegura que não ocorra contaminação de dados (*data leakage*) entre as fases de treino e teste.
